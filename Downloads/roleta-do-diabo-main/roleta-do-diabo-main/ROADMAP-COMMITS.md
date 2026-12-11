@@ -67,3 +67,4 @@
 - Commit 67: bots: revisar estratégia de jogo
 - Commit 68: bots: validar comportamento por modo
 - Commit 69: bots: melhorar tomada de decisões
+- Commit 70: bots: revisar uso de moedas
