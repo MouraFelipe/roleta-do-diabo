@@ -23,3 +23,4 @@
 - Commit 23: test: testar giro cego
 - Commit 24: test: validar informações secretas
 - Commit 25: test: testar expiração das informações
+- Commit 26: test: validar acusação do traidor
