@@ -6,3 +6,4 @@
 - docs: documentar cenarios de testes das partidas
 - docs: planejar melhorias no sistema de salas
 - docs: revisar experiencia de instalacao PWA
+- docs: planejar melhorias de desempenho
