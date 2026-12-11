@@ -24,3 +24,4 @@
 - Commit 24: test: validar informações secretas
 - Commit 25: test: testar expiração das informações
 - Commit 26: test: validar acusação do traidor
+- Commit 27: test: testar empate no leilão
