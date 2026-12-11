@@ -97,3 +97,4 @@
 - Commit 97: chore: revisar compatibilidade de navegadores
 - Commit 98: chore: documentar execução dos testes
 - Commit 99: chore: revisar configurações do projeto
+- Commit 100: chore: planejar próxima versão
