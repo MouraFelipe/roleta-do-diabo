@@ -11,3 +11,4 @@
 - Commit 11: test: validar distribuição de balas
 - Commit 12: test: validar limite de jogadores
 - Commit 13: test: testar partida com três jogadores
+- Commit 14: test: testar partida com quatro jogadores
