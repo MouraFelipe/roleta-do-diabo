@@ -82,3 +82,4 @@
 - Commit 82: refactor: separar lógica de interface
 - Commit 83: refactor: organizar funções de partida
 - Commit 84: refactor: revisar gerenciamento de estado
+- Commit 85: refactor: reduzir dependências globais
