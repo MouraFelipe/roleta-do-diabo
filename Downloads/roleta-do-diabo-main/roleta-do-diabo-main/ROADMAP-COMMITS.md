@@ -10,3 +10,4 @@
 - Commit 10: docs: documentar salas online
 - Commit 11: test: validar distribuição de balas
 - Commit 12: test: validar limite de jogadores
+- Commit 13: test: testar partida com três jogadores
