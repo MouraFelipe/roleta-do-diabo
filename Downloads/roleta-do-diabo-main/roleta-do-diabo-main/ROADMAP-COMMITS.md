@@ -17,3 +17,4 @@
 - Commit 17: test: validar custo das ações
 - Commit 18: test: validar saldo de moedas
 - Commit 19: test: testar passagem de turno
+- Commit 20: test: validar fim da partida
