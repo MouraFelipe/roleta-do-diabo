@@ -7,3 +7,4 @@
 - docs: planejar melhorias no sistema de salas
 - docs: revisar experiencia de instalacao PWA
 - docs: planejar melhorias de desempenho
+- docs: registrar prioridades da proxima versao
