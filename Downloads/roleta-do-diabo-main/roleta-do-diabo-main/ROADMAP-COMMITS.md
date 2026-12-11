@@ -13,3 +13,4 @@
 - Commit 13: test: testar partida com três jogadores
 - Commit 14: test: testar partida com quatro jogadores
 - Commit 15: test: testar partida com cinco jogadores
+- Commit 16: test: testar partida com seis jogadores
