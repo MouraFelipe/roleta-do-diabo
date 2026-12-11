@@ -44,3 +44,4 @@
 - Commit 44: ui: revisar ícones
 - Commit 45: ui: melhorar animações
 - Commit 46: ui: revisar estados desabilitados
+- Commit 47: ui: melhorar feedback de eliminação
