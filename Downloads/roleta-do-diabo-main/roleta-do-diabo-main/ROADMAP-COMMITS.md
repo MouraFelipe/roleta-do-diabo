@@ -28,3 +28,4 @@
 - Commit 28: test: validar pagamento dos lances
 - Commit 29: test: testar modo Volta Completa
 - Commit 30: test: revisar cenários de regressão
+- Commit 31: ui: melhorar tela inicial
