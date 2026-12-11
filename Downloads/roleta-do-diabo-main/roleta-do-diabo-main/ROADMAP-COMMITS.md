@@ -53,3 +53,4 @@
 - Commit 53: pwa: melhorar suporte offline
 - Commit 54: pwa: revisar service worker
 - Commit 55: pwa: planejar atualização do aplicativo
+- Commit 56: pwa: validar instalação mobile
