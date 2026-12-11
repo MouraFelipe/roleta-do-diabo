@@ -42,3 +42,4 @@
 - Commit 42: ui: revisar layout responsivo
 - Commit 43: ui: melhorar contraste dos textos
 - Commit 44: ui: revisar ícones
+- Commit 45: ui: melhorar animações
