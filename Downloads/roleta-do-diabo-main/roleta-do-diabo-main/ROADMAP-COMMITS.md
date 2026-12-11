@@ -63,3 +63,4 @@
 - Commit 63: online: melhorar mensagens de conexão
 - Commit 64: online: revisar substituição por bots
 - Commit 65: online: validar permissões do anfitrião
+- Commit 66: bots: melhorar decisões automatizadas
