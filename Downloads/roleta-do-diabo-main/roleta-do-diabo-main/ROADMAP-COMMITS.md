@@ -34,3 +34,4 @@
 - Commit 34: ui: revisar cartões de jogadores
 - Commit 35: ui: melhorar apresentação da roleta
 - Commit 36: ui: revisar mensagens de status
+- Commit 37: ui: melhorar feedback de ações
