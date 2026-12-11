@@ -30,3 +30,4 @@
 - Commit 30: test: revisar cenários de regressão
 - Commit 31: ui: melhorar tela inicial
 - Commit 32: ui: revisar botões de ação
+- Commit 33: ui: melhorar indicadores de moedas
