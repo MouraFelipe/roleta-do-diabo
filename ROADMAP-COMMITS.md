@@ -3,3 +3,4 @@
 - docs: planejar aprimoramentos dos bots
 - docs: revisar acessibilidade da interface
 - docs: planejar melhorias para dispositivos moveis
+- docs: documentar cenarios de testes das partidas
