@@ -75,3 +75,4 @@
 - Commit 75: quality: documentar critérios de aceite
 - Commit 76: quality: revisar segurança das informações
 - Commit 77: quality: avaliar desempenho
+- Commit 78: quality: revisar acessibilidade
