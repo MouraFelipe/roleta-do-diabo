@@ -48,3 +48,4 @@
 - Commit 48: ui: revisar histórico da partida
 - Commit 49: ui: melhorar apresentação das regras
 - Commit 50: ui: revisar configurações da partida
+- Commit 51: pwa: revisar manifesto
