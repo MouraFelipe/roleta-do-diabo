@@ -59,3 +59,4 @@
 - Commit 59: online: revisar reconexão
 - Commit 60: online: tratar desconexões
 - Commit 61: online: validar limite de participantes
+- Commit 62: online: revisar sincronização de partidas
