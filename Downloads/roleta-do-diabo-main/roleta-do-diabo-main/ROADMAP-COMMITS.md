@@ -3,3 +3,4 @@
 - Commit 3: docs: documentar economia de moedas
 - Commit 4: docs: explicar sistema de balas
 - Commit 5: docs: documentar funcionamento do tambor
+- Commit 6: docs: documentar modo Traidor Oculto
