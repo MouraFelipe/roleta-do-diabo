@@ -32,3 +32,4 @@
 - Commit 32: ui: revisar botões de ação
 - Commit 33: ui: melhorar indicadores de moedas
 - Commit 34: ui: revisar cartões de jogadores
+- Commit 35: ui: melhorar apresentação da roleta
