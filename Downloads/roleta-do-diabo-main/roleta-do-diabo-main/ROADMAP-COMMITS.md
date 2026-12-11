@@ -81,3 +81,4 @@
 - Commit 81: refactor: planejar modularização do jogo
 - Commit 82: refactor: separar lógica de interface
 - Commit 83: refactor: organizar funções de partida
+- Commit 84: refactor: revisar gerenciamento de estado
