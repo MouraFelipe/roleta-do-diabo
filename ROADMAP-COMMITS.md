@@ -1,3 +1,4 @@
 ﻿- docs: planejar melhorias na experiencia dos jogadores
 - docs: documentar melhorias no modo multiplayer
 - docs: planejar aprimoramentos dos bots
+- docs: revisar acessibilidade da interface
