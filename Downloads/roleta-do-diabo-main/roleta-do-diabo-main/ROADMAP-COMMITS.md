@@ -57,3 +57,4 @@
 - Commit 57: online: revisar criação de salas
 - Commit 58: online: melhorar entrada por código
 - Commit 59: online: revisar reconexão
+- Commit 60: online: tratar desconexões
