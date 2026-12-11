@@ -88,3 +88,4 @@
 - Commit 88: refactor: melhorar legibilidade do código
 - Commit 89: refactor: organizar eventos do jogo
 - Commit 90: refactor: planejar arquitetura futura
+- Commit 91: chore: revisar documentação
