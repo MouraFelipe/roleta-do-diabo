@@ -54,3 +54,4 @@
 - Commit 54: pwa: revisar service worker
 - Commit 55: pwa: planejar atualização do aplicativo
 - Commit 56: pwa: validar instalação mobile
+- Commit 57: online: revisar criação de salas
