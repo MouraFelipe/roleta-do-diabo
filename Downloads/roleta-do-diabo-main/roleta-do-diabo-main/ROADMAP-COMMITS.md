@@ -51,3 +51,4 @@
 - Commit 51: pwa: revisar manifesto
 - Commit 52: pwa: revisar ícones do aplicativo
 - Commit 53: pwa: melhorar suporte offline
+- Commit 54: pwa: revisar service worker
