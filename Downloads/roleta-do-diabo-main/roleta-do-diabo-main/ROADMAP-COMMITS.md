@@ -18,3 +18,4 @@
 - Commit 18: test: validar saldo de moedas
 - Commit 19: test: testar passagem de turno
 - Commit 20: test: validar fim da partida
+- Commit 21: test: testar identificação dos vencedores
