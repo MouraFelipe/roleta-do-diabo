@@ -8,3 +8,4 @@
 - Commit 8: docs: documentar modo Volta Completa
 - Commit 9: docs: explicar funcionamento dos bots
 - Commit 10: docs: documentar salas online
+- Commit 11: test: validar distribuição de balas
