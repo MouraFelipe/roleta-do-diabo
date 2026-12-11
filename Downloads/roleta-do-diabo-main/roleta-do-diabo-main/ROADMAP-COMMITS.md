@@ -58,3 +58,4 @@
 - Commit 58: online: melhorar entrada por código
 - Commit 59: online: revisar reconexão
 - Commit 60: online: tratar desconexões
+- Commit 61: online: validar limite de participantes
