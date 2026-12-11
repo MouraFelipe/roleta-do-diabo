@@ -56,3 +56,4 @@
 - Commit 56: pwa: validar instalação mobile
 - Commit 57: online: revisar criação de salas
 - Commit 58: online: melhorar entrada por código
+- Commit 59: online: revisar reconexão
