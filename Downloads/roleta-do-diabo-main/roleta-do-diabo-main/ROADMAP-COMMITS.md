@@ -1,0 +1,100 @@
+﻿- Commit 1: docs: documentar regras do jogo
+- Commit 2: docs: detalhar modos de partida
+- Commit 3: docs: documentar economia de moedas
+- Commit 4: docs: explicar sistema de balas
+- Commit 5: docs: documentar funcionamento do tambor
+- Commit 6: docs: documentar modo Traidor Oculto
+- Commit 7: docs: documentar modo Leilão da Bala
+- Commit 8: docs: documentar modo Volta Completa
+- Commit 9: docs: explicar funcionamento dos bots
+- Commit 10: docs: documentar salas online
+- Commit 11: test: validar distribuição de balas
+- Commit 12: test: validar limite de jogadores
+- Commit 13: test: testar partida com três jogadores
+- Commit 14: test: testar partida com quatro jogadores
+- Commit 15: test: testar partida com cinco jogadores
+- Commit 16: test: testar partida com seis jogadores
+- Commit 17: test: validar custo das ações
+- Commit 18: test: validar saldo de moedas
+- Commit 19: test: testar passagem de turno
+- Commit 20: test: validar fim da partida
+- Commit 21: test: testar identificação dos vencedores
+- Commit 22: test: validar rotação do tambor
+- Commit 23: test: testar giro cego
+- Commit 24: test: validar informações secretas
+- Commit 25: test: testar expiração das informações
+- Commit 26: test: validar acusação do traidor
+- Commit 27: test: testar empate no leilão
+- Commit 28: test: validar pagamento dos lances
+- Commit 29: test: testar modo Volta Completa
+- Commit 30: test: revisar cenários de regressão
+- Commit 31: ui: melhorar tela inicial
+- Commit 32: ui: revisar botões de ação
+- Commit 33: ui: melhorar indicadores de moedas
+- Commit 34: ui: revisar cartões de jogadores
+- Commit 35: ui: melhorar apresentação da roleta
+- Commit 36: ui: revisar mensagens de status
+- Commit 37: ui: melhorar feedback de ações
+- Commit 38: ui: revisar tela de vitória
+- Commit 39: ui: melhorar apresentação do lobby
+- Commit 40: ui: revisar código da sala
+- Commit 41: ui: melhorar experiência mobile
+- Commit 42: ui: revisar layout responsivo
+- Commit 43: ui: melhorar contraste dos textos
+- Commit 44: ui: revisar ícones
+- Commit 45: ui: melhorar animações
+- Commit 46: ui: revisar estados desabilitados
+- Commit 47: ui: melhorar feedback de eliminação
+- Commit 48: ui: revisar histórico da partida
+- Commit 49: ui: melhorar apresentação das regras
+- Commit 50: ui: revisar configurações da partida
+- Commit 51: pwa: revisar manifesto
+- Commit 52: pwa: revisar ícones do aplicativo
+- Commit 53: pwa: melhorar suporte offline
+- Commit 54: pwa: revisar service worker
+- Commit 55: pwa: planejar atualização do aplicativo
+- Commit 56: pwa: validar instalação mobile
+- Commit 57: online: revisar criação de salas
+- Commit 58: online: melhorar entrada por código
+- Commit 59: online: revisar reconexão
+- Commit 60: online: tratar desconexões
+- Commit 61: online: validar limite de participantes
+- Commit 62: online: revisar sincronização de partidas
+- Commit 63: online: melhorar mensagens de conexão
+- Commit 64: online: revisar substituição por bots
+- Commit 65: online: validar permissões do anfitrião
+- Commit 66: bots: melhorar decisões automatizadas
+- Commit 67: bots: revisar estratégia de jogo
+- Commit 68: bots: validar comportamento por modo
+- Commit 69: bots: melhorar tomada de decisões
+- Commit 70: bots: revisar uso de moedas
+- Commit 71: quality: mapear riscos do jogo
+- Commit 72: quality: revisar regras de negócio
+- Commit 73: quality: planejar testes unitários
+- Commit 74: quality: revisar cobertura de testes
+- Commit 75: quality: documentar critérios de aceite
+- Commit 76: quality: revisar segurança das informações
+- Commit 77: quality: avaliar desempenho
+- Commit 78: quality: revisar acessibilidade
+- Commit 79: quality: planejar regressão
+- Commit 80: quality: documentar cenários críticos
+- Commit 81: refactor: planejar modularização do jogo
+- Commit 82: refactor: separar lógica de interface
+- Commit 83: refactor: organizar funções de partida
+- Commit 84: refactor: revisar gerenciamento de estado
+- Commit 85: refactor: reduzir dependências globais
+- Commit 86: refactor: organizar constantes
+- Commit 87: refactor: revisar funções auxiliares
+- Commit 88: refactor: melhorar legibilidade do código
+- Commit 89: refactor: organizar eventos do jogo
+- Commit 90: refactor: planejar arquitetura futura
+- Commit 91: chore: revisar documentação
+- Commit 92: chore: organizar estrutura do projeto
+- Commit 93: chore: revisar dependências
+- Commit 94: chore: documentar ambiente local
+- Commit 95: chore: revisar processo de publicação
+- Commit 96: chore: criar checklist de qualidade
+- Commit 97: chore: revisar compatibilidade de navegadores
+- Commit 98: chore: documentar execução dos testes
+- Commit 99: chore: revisar configurações do projeto
+- Commit 100: chore: planejar próxima versão
