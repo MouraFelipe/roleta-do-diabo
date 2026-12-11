@@ -15,3 +15,4 @@
 - Commit 15: test: testar partida com cinco jogadores
 - Commit 16: test: testar partida com seis jogadores
 - Commit 17: test: validar custo das ações
+- Commit 18: test: validar saldo de moedas
