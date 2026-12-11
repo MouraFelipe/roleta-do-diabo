@@ -21,3 +21,4 @@
 - Commit 21: test: testar identificação dos vencedores
 - Commit 22: test: validar rotação do tambor
 - Commit 23: test: testar giro cego
+- Commit 24: test: validar informações secretas
