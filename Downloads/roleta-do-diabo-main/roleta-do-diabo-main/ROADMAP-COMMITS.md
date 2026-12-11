@@ -80,3 +80,4 @@
 - Commit 80: quality: documentar cenários críticos
 - Commit 81: refactor: planejar modularização do jogo
 - Commit 82: refactor: separar lógica de interface
+- Commit 83: refactor: organizar funções de partida
