@@ -1,2 +1,3 @@
 ﻿- Commit 1: docs: documentar regras do jogo
 - Commit 2: docs: detalhar modos de partida
+- Commit 3: docs: documentar economia de moedas
