@@ -26,3 +26,4 @@
 - Commit 26: test: validar acusação do traidor
 - Commit 27: test: testar empate no leilão
 - Commit 28: test: validar pagamento dos lances
+- Commit 29: test: testar modo Volta Completa
