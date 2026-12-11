@@ -5,3 +5,4 @@
 - Commit 5: docs: documentar funcionamento do tambor
 - Commit 6: docs: documentar modo Traidor Oculto
 - Commit 7: docs: documentar modo Leilão da Bala
+- Commit 8: docs: documentar modo Volta Completa
