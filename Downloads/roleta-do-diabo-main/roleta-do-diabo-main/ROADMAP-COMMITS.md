@@ -62,3 +62,4 @@
 - Commit 62: online: revisar sincronização de partidas
 - Commit 63: online: melhorar mensagens de conexão
 - Commit 64: online: revisar substituição por bots
+- Commit 65: online: validar permissões do anfitrião
