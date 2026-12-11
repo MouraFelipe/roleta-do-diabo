@@ -1,0 +1,1 @@
+﻿- docs: planejar melhorias na experiencia dos jogadores
