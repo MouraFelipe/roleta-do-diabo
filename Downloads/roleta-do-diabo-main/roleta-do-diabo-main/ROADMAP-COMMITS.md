@@ -87,3 +87,4 @@
 - Commit 87: refactor: revisar funções auxiliares
 - Commit 88: refactor: melhorar legibilidade do código
 - Commit 89: refactor: organizar eventos do jogo
+- Commit 90: refactor: planejar arquitetura futura
