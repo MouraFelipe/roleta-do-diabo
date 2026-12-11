@@ -43,3 +43,4 @@
 - Commit 43: ui: melhorar contraste dos textos
 - Commit 44: ui: revisar ícones
 - Commit 45: ui: melhorar animações
+- Commit 46: ui: revisar estados desabilitados
