@@ -93,3 +93,4 @@
 - Commit 93: chore: revisar dependências
 - Commit 94: chore: documentar ambiente local
 - Commit 95: chore: revisar processo de publicação
+- Commit 96: chore: criar checklist de qualidade
