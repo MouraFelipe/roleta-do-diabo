@@ -85,3 +85,4 @@
 - Commit 85: refactor: reduzir dependências globais
 - Commit 86: refactor: organizar constantes
 - Commit 87: refactor: revisar funções auxiliares
+- Commit 88: refactor: melhorar legibilidade do código
