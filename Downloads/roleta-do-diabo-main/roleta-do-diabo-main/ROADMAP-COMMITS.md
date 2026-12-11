@@ -69,3 +69,4 @@
 - Commit 69: bots: melhorar tomada de decisões
 - Commit 70: bots: revisar uso de moedas
 - Commit 71: quality: mapear riscos do jogo
+- Commit 72: quality: revisar regras de negócio
