@@ -41,3 +41,4 @@
 - Commit 41: ui: melhorar experiência mobile
 - Commit 42: ui: revisar layout responsivo
 - Commit 43: ui: melhorar contraste dos textos
+- Commit 44: ui: revisar ícones
