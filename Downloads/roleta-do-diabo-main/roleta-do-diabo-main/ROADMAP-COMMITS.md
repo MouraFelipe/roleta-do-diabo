@@ -65,3 +65,4 @@
 - Commit 65: online: validar permissões do anfitrião
 - Commit 66: bots: melhorar decisões automatizadas
 - Commit 67: bots: revisar estratégia de jogo
+- Commit 68: bots: validar comportamento por modo
