@@ -37,3 +37,4 @@
 - Commit 37: ui: melhorar feedback de ações
 - Commit 38: ui: revisar tela de vitória
 - Commit 39: ui: melhorar apresentação do lobby
+- Commit 40: ui: revisar código da sala
