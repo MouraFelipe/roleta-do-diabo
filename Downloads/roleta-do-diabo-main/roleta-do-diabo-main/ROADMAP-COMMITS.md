@@ -90,3 +90,4 @@
 - Commit 90: refactor: planejar arquitetura futura
 - Commit 91: chore: revisar documentação
 - Commit 92: chore: organizar estrutura do projeto
+- Commit 93: chore: revisar dependências
