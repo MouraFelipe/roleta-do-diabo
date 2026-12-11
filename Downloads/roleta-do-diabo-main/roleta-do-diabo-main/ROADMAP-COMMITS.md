@@ -72,3 +72,4 @@
 - Commit 72: quality: revisar regras de negócio
 - Commit 73: quality: planejar testes unitários
 - Commit 74: quality: revisar cobertura de testes
+- Commit 75: quality: documentar critérios de aceite
