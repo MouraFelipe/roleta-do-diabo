@@ -92,3 +92,4 @@
 - Commit 92: chore: organizar estrutura do projeto
 - Commit 93: chore: revisar dependências
 - Commit 94: chore: documentar ambiente local
+- Commit 95: chore: revisar processo de publicação
