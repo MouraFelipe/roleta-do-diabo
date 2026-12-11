@@ -39,3 +39,4 @@
 - Commit 39: ui: melhorar apresentação do lobby
 - Commit 40: ui: revisar código da sala
 - Commit 41: ui: melhorar experiência mobile
+- Commit 42: ui: revisar layout responsivo
