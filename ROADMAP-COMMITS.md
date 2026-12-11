@@ -5,3 +5,4 @@
 - docs: planejar melhorias para dispositivos moveis
 - docs: documentar cenarios de testes das partidas
 - docs: planejar melhorias no sistema de salas
+- docs: revisar experiencia de instalacao PWA
