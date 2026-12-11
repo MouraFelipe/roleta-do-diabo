@@ -7,3 +7,4 @@
 - Commit 7: docs: documentar modo Leilão da Bala
 - Commit 8: docs: documentar modo Volta Completa
 - Commit 9: docs: explicar funcionamento dos bots
+- Commit 10: docs: documentar salas online
