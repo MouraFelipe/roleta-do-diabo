@@ -45,3 +45,4 @@
 - Commit 45: ui: melhorar animações
 - Commit 46: ui: revisar estados desabilitados
 - Commit 47: ui: melhorar feedback de eliminação
+- Commit 48: ui: revisar histórico da partida
